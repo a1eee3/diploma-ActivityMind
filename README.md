@@ -1,4 +1,4 @@
-# ActivityMind
+  # ActivityMind
 
 Автор: Ғалымжанұлы Әлижан, ВТ(КИ)и-24-1б
 
@@ -38,3 +38,16 @@ Laravel, PHP, MySQL, JavaScript, Python
 
 ### 4. Sequence: ЖИ талдауы негізінде жеке ұсыныстар алу
 ![Sequence](diagrams/04-sequence.png)
+
+### 6. Интерфейс
+Figma: [Прототип]([https://www.figma.com/proto/ВАША-ССЫЛКА](https://www.figma.com/design/jDlsSwSunnxCzUnf7sSFYd/Untitled?node-id=0-1&t=nL3uMl1ylZ5u2aga-1))
+
+![01-login](diagrams/ui/01-login.png)
+![02-dashboard](diagrams/ui/02-dashboard.png)
+![03-statistics](diagrams/ui/03-statistics.png)
+![04-period](diagrams/ui/04-period.png)
+![05-analysis](diagrams/ui/05-analysis.png)
+![06-recommendations](diagrams/ui/06-recommendations.png)
+![07-no-data](diagrams/ui/07-no-data.png)
+![08-habits](diagrams/ui/08-habits.png)
+![09-tasks](diagrams/ui/09-tasks.png)
