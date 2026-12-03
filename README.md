@@ -49,5 +49,5 @@ Figma: [Прототип](https://www.figma.com/design/jDlsSwSunnxCzUnf7sSFYd/Un
 ![05-analysis](diagrams/ui/05-analysis.png)
 ![06-recommendations](diagrams/ui/06-recommendations.png)
 ![07-no-data](diagrams/ui/07-no-data.png)
-![08-habits](diagrams/ui/08-habits.png)
-![09-tasks](diagrams/ui/09-tasks.png)
+![08-habits](diagrams/ui/08-goals.png)
+![09-tasks](diagrams/ui/09-devices.png)
