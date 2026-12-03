@@ -40,7 +40,7 @@ Laravel, PHP, MySQL, JavaScript, Python
 ![Sequence](diagrams/04-sequence.png)
 
 ### 6. Интерфейс
-Figma: [Прототип]([https://www.figma.com/proto/ВАША-ССЫЛКА](https://www.figma.com/design/jDlsSwSunnxCzUnf7sSFYd/Untitled?node-id=0-1&t=nL3uMl1ylZ5u2aga-1))
+Figma: [Прототип](https://www.figma.com/design/jDlsSwSunnxCzUnf7sSFYd/Untitled?node-id=0-1&t=nL3uMl1ylZ5u2aga-1)
 
 ![01-login](diagrams/ui/01-login.png)
 ![02-dashboard](diagrams/ui/02-dashboard.png)
